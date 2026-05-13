@@ -1,0 +1,438 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<svg height="434pt" viewBox="0 0 795 434" width="795pt" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+ <title>Figure 1</title>
+ <desc>
+Creator: GL2PS 1.4.2, (C) 1999-2020 C. Geuzaine
+For: Octave
+CreationDate: Wed May 13 12:59:24 2026
+</desc>
+ <defs/>
+ <polygon fill="#ffffff" points="0,0 795,0 795,434 0,434"/>
+ <g>
+  <polygon fill="#ffffff" points="0,434 795,434 795,0 0,0" shape-rendering="crispEdges"/>
+  <clipPath id="cp00795434">
+   <polygon points="0,434 795,434 795,0 0,0"/>
+  </clipPath>
+  <g clip-path="url(#cp00795434)">
+   <g font-family="FreeSans" font-size="8" font-style="normal" font-weight="bold" transform="translate(107.577,37.5628) rotate(-0,20.5,0)" xml:space="preserve">
+    <text fill="rgb(0,0,0)" x="0 3 " y="-4">(f</text>
+    <text fill="rgb(0,0,0)" font-size="5.6" x="6 " y="-2">x</text>
+    <text fill="rgb(0,0,0)" x="9 11 " y="-4">,f</text>
+    <text fill="rgb(0,0,0)" font-size="5.6" x="14 " y="-2">y</text>
+    <text fill="rgb(0,0,0)" x="17 20 25 28 32 34 38 " y="-4">)=(0,1)</text>
+   </g>
+   <image height="16" image-rendering="optimizeSpeed" transform="matrix(3.01131,0,0,-3.01131,103.986,95.7437)" width="16" x="0" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAIAAACQkWg2AAAAVUlEQVQokZXSoREAMQhE0WMmhh5iY6Kg/yKIQqBTQyxXw//+zZqV995HGvdeBjKTgYhg4JyDgKy1GFBVBHB4Ycw5Gdh7M+DuDJgZAlJVDNC3Sncj8ANbsBgcen+LFgAAAABJRU5ErkJggg==" y="0"/>
+  </g>
+  <clipPath id="cp00795434">
+   <polygon points="0,434 795,434 795,0 0,0"/>
+  </clipPath>
+  <g clip-path="url(#cp00795434)">
+   <g font-family="FreeSans" font-size="8" font-style="normal" font-weight="bold" transform="translate(188.675,37.5628) rotate(-0,20.5,0)" xml:space="preserve">
+    <text fill="rgb(0,0,0)" x="0 3 " y="-4">(f</text>
+    <text fill="rgb(0,0,0)" font-size="5.6" x="6 " y="-2">x</text>
+    <text fill="rgb(0,0,0)" x="9 11 " y="-4">,f</text>
+    <text fill="rgb(0,0,0)" font-size="5.6" x="14 " y="-2">y</text>
+    <text fill="rgb(0,0,0)" x="17 20 25 28 32 34 38 " y="-4">)=(1,0)</text>
+   </g>
+   <image height="16" image-rendering="optimizeSpeed" transform="matrix(3.01131,0,0,-3.01131,185.084,95.7437)" width="16" x="0" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAIAAACQkWg2AAAAQklEQVQoke3LMRHAQAgEwCQdHk4BFfgXAdUpOA+UREPKzPz2e+/uzEgi2d1VRVLSzJgZAHePiMx0dwDP9dEJJ/wnvNB0GwLfHiPAAAAAAElFTkSuQmCC" y="0"/>
+  </g>
+  <clipPath id="cp00795434">
+   <polygon points="0,434 795,434 795,0 0,0"/>
+  </clipPath>
+  <g clip-path="url(#cp00795434)">
+   <g font-family="FreeSans" font-size="8" font-style="normal" font-weight="bold" transform="translate(269.773,37.5628) rotate(-0,20.5,0)" xml:space="preserve">
+    <text fill="rgb(0,0,0)" x="0 3 " y="-4">(f</text>
+    <text fill="rgb(0,0,0)" font-size="5.6" x="6 " y="-2">x</text>
+    <text fill="rgb(0,0,0)" x="9 11 " y="-4">,f</text>
+    <text fill="rgb(0,0,0)" font-size="5.6" x="14 " y="-2">y</text>
+    <text fill="rgb(0,0,0)" x="17 20 25 28 32 34 38 " y="-4">)=(1,1)</text>
+   </g>
+   <image height="16" image-rendering="optimizeSpeed" transform="matrix(3.01131,0,0,-3.01131,266.182,95.7437)" width="16" x="0" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAIAAACQkWg2AAAAwklEQVQokZXSOwrDMAwGYAUJjDzlAF4yBTTZB8iU+5NMPoHOEGOIQwfTkr5SV6PFh4X0d9u2MXNKSVVjjOu6LssSY1TVlBIzO+dExHsfQhARUlXnXG3Ac1WjqudHnOfZGGOtZWZrrTEGEbuuK6XknNO9cs6lFADAcRyJqN1g3/cA0G7wOI76V6PB83wtBvd9/8tgPUK7wWEY3nd3YXCapo/7/mYohHBxVwB4yQF576+z8GJIRH7m52yoMXMPQ+05reYGAMcJgj6O4WMAAAAASUVORK5CYII=" y="0"/>
+  </g>
+  <clipPath id="cp00795434">
+   <polygon points="0,434 795,434 795,0 0,0"/>
+  </clipPath>
+  <g clip-path="url(#cp00795434)">
+   <g font-family="FreeSans" font-size="8" font-style="normal" font-weight="bold" transform="translate(350.871,37.5628) rotate(-0,20.5,0)" xml:space="preserve">
+    <text fill="rgb(0,0,0)" x="0 3 " y="-4">(f</text>
+    <text fill="rgb(0,0,0)" font-size="5.6" x="6 " y="-2">x</text>
+    <text fill="rgb(0,0,0)" x="9 11 " y="-4">,f</text>
+    <text fill="rgb(0,0,0)" font-size="5.6" x="14 " y="-2">y</text>
+    <text fill="rgb(0,0,0)" x="17 20 25 28 32 34 38 " y="-4">)=(0,2)</text>
+   </g>
+   <image height="16" image-rendering="optimizeSpeed" transform="matrix(3.01131,0,0,-3.01131,347.28,95.7437)" width="16" x="0" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAIAAACQkWg2AAAAPklEQVQoke3RQQ0AMAxC0TWplapCX00VMZ2F/fu4v5BAzMwhye5GIKoKARzckJJYA10pdheBtM3A/+EF0B8uWVkYD41q21YAAAAASUVORK5CYII=" y="0"/>
+  </g>
+  <clipPath id="cp00795434">
+   <polygon points="0,434 795,434 795,0 0,0"/>
+  </clipPath>
+  <g clip-path="url(#cp00795434)">
+   <g font-family="FreeSans" font-size="8" font-style="normal" font-weight="bold" transform="translate(431.969,37.5628) rotate(-0,20.5,0)" xml:space="preserve">
+    <text fill="rgb(0,0,0)" x="0 3 " y="-4">(f</text>
+    <text fill="rgb(0,0,0)" font-size="5.6" x="6 " y="-2">x</text>
+    <text fill="rgb(0,0,0)" x="9 11 " y="-4">,f</text>
+    <text fill="rgb(0,0,0)" font-size="5.6" x="14 " y="-2">y</text>
+    <text fill="rgb(0,0,0)" x="17 20 25 28 32 34 38 " y="-4">)=(2,0)</text>
+   </g>
+   <image height="16" image-rendering="optimizeSpeed" transform="matrix(3.01131,0,0,-3.01131,428.378,95.7437)" width="16" x="0" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAIAAACQkWg2AAAAL0lEQVQokWP4////rVu3GhoaVFVVGRgYVFVV6+vrb926hUuciYFEMKphVMPQ0QAARfUYB8TDKZoAAAAASUVORK5CYII=" y="0"/>
+  </g>
+  <clipPath id="cp00795434">
+   <polygon points="0,434 795,434 795,0 0,0"/>
+  </clipPath>
+  <g clip-path="url(#cp00795434)">
+   <g font-family="FreeSans" font-size="8" font-style="normal" font-weight="bold" transform="translate(513.067,37.5628) rotate(-0,20.5,0)" xml:space="preserve">
+    <text fill="rgb(0,0,0)" x="0 3 " y="-4">(f</text>
+    <text fill="rgb(0,0,0)" font-size="5.6" x="6 " y="-2">x</text>
+    <text fill="rgb(0,0,0)" x="9 11 " y="-4">,f</text>
+    <text fill="rgb(0,0,0)" font-size="5.6" x="14 " y="-2">y</text>
+    <text fill="rgb(0,0,0)" x="17 20 25 28 32 34 38 " y="-4">)=(1,2)</text>
+   </g>
+   <image height="16" image-rendering="optimizeSpeed" transform="matrix(3.01131,0,0,-3.01131,509.476,95.7437)" width="16" x="0" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAIAAACQkWg2AAAAr0lEQVQoke3RPQrEIBAFYJapJJAiRdIMWKVJlZzHO3iYlF7KVBZ2CSpIwMJCO9lmWZb9yabZbg/wMfPeu2itEZEQknM2xiillmWRUiqljDE5Z0IIIg7DMI7jNE3QNE1KCQDquu66jlJKKUXEtm2rqiqlxBi999u2retqrQXnnLV23/eTDEIId32GQd/3T0ePGXDO3/76iYEQ4iDiK4N5nr8288iAMXay0Bv77/CLHa52nIIbnK13+gAAAABJRU5ErkJggg==" y="0"/>
+  </g>
+  <clipPath id="cp00795434">
+   <polygon points="0,434 795,434 795,0 0,0"/>
+  </clipPath>
+  <g clip-path="url(#cp00795434)">
+   <g font-family="FreeSans" font-size="8" font-style="normal" font-weight="bold" transform="translate(594.165,37.5628) rotate(-0,20.5,0)" xml:space="preserve">
+    <text fill="rgb(0,0,0)" x="0 3 " y="-4">(f</text>
+    <text fill="rgb(0,0,0)" font-size="5.6" x="6 " y="-2">x</text>
+    <text fill="rgb(0,0,0)" x="9 11 " y="-4">,f</text>
+    <text fill="rgb(0,0,0)" font-size="5.6" x="14 " y="-2">y</text>
+    <text fill="rgb(0,0,0)" x="17 20 25 28 32 34 38 " y="-4">)=(2,1)</text>
+   </g>
+   <image height="16" image-rendering="optimizeSpeed" transform="matrix(3.01131,0,0,-3.01131,590.574,95.7437)" width="16" x="0" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAIAAACQkWg2AAAAwklEQVQokZXSMQqEMBAF0IVfDYLYiI1grDxFKg+Q2soreAax8Ta5UgIWgpWQ2IhssYvIGjXbvmJm+PNf1lprrZRSCEFERCSEkFJeOeq6TpIEwDRNSqlxHLdti+OYMeZ0lGWZZVkYhsaYYRi01vM8B0GQpqnTURTF1TCnI4qiq2FOx/3FZ8eyLDcXnx3ruv61BER0H8uPI8/zx+yPDs75Y/ZHR1VVPg/eHU3T+Dx4d7Rt69mir/d979mij6PrOv+qMsbe1vJ88vMMbBcAAAAASUVORK5CYII=" y="0"/>
+  </g>
+  <clipPath id="cp00795434">
+   <polygon points="0,434 795,434 795,0 0,0"/>
+  </clipPath>
+  <g clip-path="url(#cp00795434)">
+   <g font-family="FreeSans" font-size="8" font-style="normal" font-weight="bold" transform="translate(675.263,37.5628) rotate(-0,20.5,0)" xml:space="preserve">
+    <text fill="rgb(0,0,0)" x="0 3 " y="-4">(f</text>
+    <text fill="rgb(0,0,0)" font-size="5.6" x="6 " y="-2">x</text>
+    <text fill="rgb(0,0,0)" x="9 11 " y="-4">,f</text>
+    <text fill="rgb(0,0,0)" font-size="5.6" x="14 " y="-2">y</text>
+    <text fill="rgb(0,0,0)" x="17 20 25 28 32 34 38 " y="-4">)=(2,2)</text>
+   </g>
+   <image height="16" image-rendering="optimizeSpeed" transform="matrix(3.01131,0,0,-3.01131,671.672,95.7437)" width="16" x="0" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAIAAACQkWg2AAAAjUlEQVQokc3RvQ3FIAwEYFvegNa1p2IHVjAzUDIa1HHJCqSIhKL88EL32u90lqWDUkrvvZQSYxQRABARVR2uqmcn5xwziwgzI+K2bbVWMwOA4QBgZofTJfvZodbaUodE5J5NOhRCeMzeOpRzfssenVJKk3t3J+/9/IeLf9rh7F93GL6ww+FrOyDiH+6wA5NGLAfPIJOPAAAAAElFTkSuQmCC" y="0"/>
+  </g>
+  <clipPath id="cp00795434">
+   <polygon points="0,434 795,434 795,0 0,0"/>
+  </clipPath>
+  <g clip-path="url(#cp00795434)">
+   <g font-family="FreeSans" font-size="8" font-style="normal" font-weight="bold" transform="translate(107.577,134.452) rotate(-0,20.5,0)" xml:space="preserve">
+    <text fill="rgb(0,0,0)" x="0 3 " y="-4">(f</text>
+    <text fill="rgb(0,0,0)" font-size="5.6" x="6 " y="-2">x</text>
+    <text fill="rgb(0,0,0)" x="9 11 " y="-4">,f</text>
+    <text fill="rgb(0,0,0)" font-size="5.6" x="14 " y="-2">y</text>
+    <text fill="rgb(0,0,0)" x="17 20 25 28 32 34 38 " y="-4">)=(0,3)</text>
+   </g>
+   <image height="16" image-rendering="optimizeSpeed" transform="matrix(3.01131,0,0,-3.01131,103.986,192.633)" width="16" x="0" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAIAAACQkWg2AAAAUklEQVQokZXSMQ0AQQgAwSf5Bg+06EHOaTg36KFGAy2nYek3kwCSmR8ZcXcWqCoK/nMOE2aGCd3NhIhAAR4sSFWxAG/p3ssEfGkzYwL+1t1FwQOmuxgKst/HvQAAAABJRU5ErkJggg==" y="0"/>
+  </g>
+  <clipPath id="cp00795434">
+   <polygon points="0,434 795,434 795,0 0,0"/>
+  </clipPath>
+  <g clip-path="url(#cp00795434)">
+   <g font-family="FreeSans" font-size="8" font-style="normal" font-weight="bold" transform="translate(188.675,134.452) rotate(-0,20.5,0)" xml:space="preserve">
+    <text fill="rgb(0,0,0)" x="0 3 " y="-4">(f</text>
+    <text fill="rgb(0,0,0)" font-size="5.6" x="6 " y="-2">x</text>
+    <text fill="rgb(0,0,0)" x="9 11 " y="-4">,f</text>
+    <text fill="rgb(0,0,0)" font-size="5.6" x="14 " y="-2">y</text>
+    <text fill="rgb(0,0,0)" x="17 20 25 28 32 34 38 " y="-4">)=(3,0)</text>
+   </g>
+   <image height="16" image-rendering="optimizeSpeed" transform="matrix(3.01131,0,0,-3.01131,185.084,192.633)" width="16" x="0" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAIAAACQkWg2AAAAP0lEQVQoke3LMQ3AQAwDwKibgRiPIX0gGU+AeE0xdKz0t1/trm2SAM45SWZGUlVJmpkk3Q2ApO2nPrrhhv+EF0WtGAdr9h9UAAAAAElFTkSuQmCC" y="0"/>
+  </g>
+  <clipPath id="cp00795434">
+   <polygon points="0,434 795,434 795,0 0,0"/>
+  </clipPath>
+  <g clip-path="url(#cp00795434)">
+   <g font-family="FreeSans" font-size="8" font-style="normal" font-weight="bold" transform="translate(269.773,134.452) rotate(-0,20.5,0)" xml:space="preserve">
+    <text fill="rgb(0,0,0)" x="0 3 " y="-4">(f</text>
+    <text fill="rgb(0,0,0)" font-size="5.6" x="6 " y="-2">x</text>
+    <text fill="rgb(0,0,0)" x="9 11 " y="-4">,f</text>
+    <text fill="rgb(0,0,0)" font-size="5.6" x="14 " y="-2">y</text>
+    <text fill="rgb(0,0,0)" x="17 20 25 28 32 34 38 " y="-4">)=(1,3)</text>
+   </g>
+   <image height="16" image-rendering="optimizeSpeed" transform="matrix(3.01131,0,0,-3.01131,266.182,192.633)" width="16" x="0" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAIAAACQkWg2AAAAz0lEQVQokZWPMQ6DMAxFsYqEMnEBj2SJGMgEt8iVOFKuAUs8oAyZfQGWWEx0YKkq2qbbl6z3vx94740xiKiUEhFmjjGGEIgoxsjMIqKUQkRjzDAMoLW+krW2hITr/NrxnYR5nkMIt+u3JOScr0REJSSklN46vpPgnPu0fktCVVU//34lwTlXbkxEkFIqNxYRyDmXGxtjHnVd7/veNA0i9n0/juM0Tdbaruvatj2Og5m3bVvXdVkWIoK/jEUEtNblxiEE8N6XGzMznOdZboyITy+AfJ5vhZBEAAAAAElFTkSuQmCC" y="0"/>
+  </g>
+  <clipPath id="cp00795434">
+   <polygon points="0,434 795,434 795,0 0,0"/>
+  </clipPath>
+  <g clip-path="url(#cp00795434)">
+   <g font-family="FreeSans" font-size="8" font-style="normal" font-weight="bold" transform="translate(350.871,134.452) rotate(-0,20.5,0)" xml:space="preserve">
+    <text fill="rgb(0,0,0)" x="0 3 " y="-4">(f</text>
+    <text fill="rgb(0,0,0)" font-size="5.6" x="6 " y="-2">x</text>
+    <text fill="rgb(0,0,0)" x="9 11 " y="-4">,f</text>
+    <text fill="rgb(0,0,0)" font-size="5.6" x="14 " y="-2">y</text>
+    <text fill="rgb(0,0,0)" x="17 20 25 28 32 34 38 " y="-4">)=(3,1)</text>
+   </g>
+   <image height="16" image-rendering="optimizeSpeed" transform="matrix(3.01131,0,0,-3.01131,347.28,192.633)" width="16" x="0" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAIAAACQkWg2AAAAqUlEQVQokZWSsQ3EIBAE0WbXAykJEVRCSVASneCIgPhqgJAPkF4WtjHOR7OjA1FrLaU454QQzrlSSq01hEBESqkYY+89xqiUIiLvPZhZSmmtJaKcc86ZiIwxUkpmTim11rTWWuvW2nEceCWG0RgzjHgipk1r7TDiiXjaxE73uQoL4rYKC+J2E5vX/FdhTVyrsCaum9h/42HEKzEZ8UpMRnz6ecyMne6z8QcuP4AW4u5ZOAAAAABJRU5ErkJggg==" y="0"/>
+  </g>
+  <clipPath id="cp00795434">
+   <polygon points="0,434 795,434 795,0 0,0"/>
+  </clipPath>
+  <g clip-path="url(#cp00795434)">
+   <g font-family="FreeSans" font-size="8" font-style="normal" font-weight="bold" transform="translate(431.969,134.452) rotate(-0,20.5,0)" xml:space="preserve">
+    <text fill="rgb(0,0,0)" x="0 3 " y="-4">(f</text>
+    <text fill="rgb(0,0,0)" font-size="5.6" x="6 " y="-2">x</text>
+    <text fill="rgb(0,0,0)" x="9 11 " y="-4">,f</text>
+    <text fill="rgb(0,0,0)" font-size="5.6" x="14 " y="-2">y</text>
+    <text fill="rgb(0,0,0)" x="17 20 25 28 32 34 38 " y="-4">)=(2,3)</text>
+   </g>
+   <image height="16" image-rendering="optimizeSpeed" transform="matrix(3.01131,0,0,-3.01131,428.378,192.633)" width="16" x="0" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAIAAACQkWg2AAAAxElEQVQokY3OvQmFMBQF4AfH5ja6guIEYqfucEdwERdwCVvbgOAGWghibSPoCBZJ+4o0EkxM+8H5+QkhpJRSSiEEMxMRETGzzbGu633fcRwXRZHneRiG53nO82xzKKWmaTqOg4iyLKuqKk1TpdS2ba+OpmnclYZjHEd3peGo61pHoyjymcJ1XTpalqXPFPZ9NyrdU2Bmo9I9hWEYbJWvjrZtbZWvjiAIPt8/HcuyfL5/OpIk8XyvHV3Xeb7Xjr7vPd9r/wN6b4MuwaS8AQAAAABJRU5ErkJggg==" y="0"/>
+  </g>
+  <clipPath id="cp00795434">
+   <polygon points="0,434 795,434 795,0 0,0"/>
+  </clipPath>
+  <g clip-path="url(#cp00795434)">
+   <g font-family="FreeSans" font-size="8" font-style="normal" font-weight="bold" transform="translate(513.067,134.452) rotate(-0,20.5,0)" xml:space="preserve">
+    <text fill="rgb(0,0,0)" x="0 3 " y="-4">(f</text>
+    <text fill="rgb(0,0,0)" font-size="5.6" x="6 " y="-2">x</text>
+    <text fill="rgb(0,0,0)" x="9 11 " y="-4">,f</text>
+    <text fill="rgb(0,0,0)" font-size="5.6" x="14 " y="-2">y</text>
+    <text fill="rgb(0,0,0)" x="17 20 25 28 32 34 38 " y="-4">)=(3,2)</text>
+   </g>
+   <image height="16" image-rendering="optimizeSpeed" transform="matrix(3.01131,0,0,-3.01131,509.476,192.633)" width="16" x="0" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAIAAACQkWg2AAAAyUlEQVQokbWRsQmFMBRFA696jYULKMgbQOwkO2QAd3AFnSGlU2QJ7cQ+hWBjaaEQS3/xQYIatfi/PcXhXg7TWhtjyrJERCJSSm3bppQiIkQsisIYo7UWQjDGhBDg+z7nPAiCvu+bplnXNUmSOI7nea7rehiGKIrSNEXEtm27roNxHA/I8zzOeRiGlwqYpmlHy7JcWm0FENGO3gyDPM8frbYCqqo6oPthIKU8oPthkGXZy7tfhbODS+Hs4Br26w5nxUOHs+I/HWzFByPwgC4LZAT8AAAAAElFTkSuQmCC" y="0"/>
+  </g>
+  <clipPath id="cp00795434">
+   <polygon points="0,434 795,434 795,0 0,0"/>
+  </clipPath>
+  <g clip-path="url(#cp00795434)">
+   <g font-family="FreeSans" font-size="8" font-style="normal" font-weight="bold" transform="translate(594.165,134.452) rotate(-0,20.5,0)" xml:space="preserve">
+    <text fill="rgb(0,0,0)" x="0 3 " y="-4">(f</text>
+    <text fill="rgb(0,0,0)" font-size="5.6" x="6 " y="-2">x</text>
+    <text fill="rgb(0,0,0)" x="9 11 " y="-4">,f</text>
+    <text fill="rgb(0,0,0)" font-size="5.6" x="14 " y="-2">y</text>
+    <text fill="rgb(0,0,0)" x="17 20 25 28 32 34 38 " y="-4">)=(0,4)</text>
+   </g>
+   <image height="16" image-rendering="optimizeSpeed" transform="matrix(3.01131,0,0,-3.01131,590.574,192.633)" width="16" x="0" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAIAAACQkWg2AAAAKUlEQVQokWOsr69noClgJNUGxv///9PWBpIBY0NDA2kaRv1AC0B7PwAAeXAX8pscAoAAAAAASUVORK5CYII=" y="0"/>
+  </g>
+  <clipPath id="cp00795434">
+   <polygon points="0,434 795,434 795,0 0,0"/>
+  </clipPath>
+  <g clip-path="url(#cp00795434)">
+   <g font-family="FreeSans" font-size="8" font-style="normal" font-weight="bold" transform="translate(675.263,134.452) rotate(-0,20.5,0)" xml:space="preserve">
+    <text fill="rgb(0,0,0)" x="0 3 " y="-4">(f</text>
+    <text fill="rgb(0,0,0)" font-size="5.6" x="6 " y="-2">x</text>
+    <text fill="rgb(0,0,0)" x="9 11 " y="-4">,f</text>
+    <text fill="rgb(0,0,0)" font-size="5.6" x="14 " y="-2">y</text>
+    <text fill="rgb(0,0,0)" x="17 20 25 28 32 34 38 " y="-4">)=(4,0)</text>
+   </g>
+   <image height="16" image-rendering="optimizeSpeed" transform="matrix(3.01131,0,0,-3.01131,671.672,192.633)" width="16" x="0" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAIAAACQkWg2AAAAL0lEQVQokWP+//8/IyPjgQMH6uvrDxw4gIvNwMBw8ODB+vp6JgYSwaiGUQ1DRwMAtAwY3xZmks4AAAAASUVORK5CYII=" y="0"/>
+  </g>
+  <clipPath id="cp00795434">
+   <polygon points="0,434 795,434 795,0 0,0"/>
+  </clipPath>
+  <g clip-path="url(#cp00795434)">
+   <g font-family="FreeSans" font-size="8" font-style="normal" font-weight="bold" transform="translate(107.577,231.342) rotate(-0,20.5,0)" xml:space="preserve">
+    <text fill="rgb(0,0,0)" x="0 3 " y="-4">(f</text>
+    <text fill="rgb(0,0,0)" font-size="5.6" x="6 " y="-2">x</text>
+    <text fill="rgb(0,0,0)" x="9 11 " y="-4">,f</text>
+    <text fill="rgb(0,0,0)" font-size="5.6" x="14 " y="-2">y</text>
+    <text fill="rgb(0,0,0)" x="17 20 25 28 32 34 38 " y="-4">)=(1,4)</text>
+   </g>
+   <image height="16" image-rendering="optimizeSpeed" transform="matrix(3.01131,0,0,-3.01131,103.986,289.523)" width="16" x="0" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAIAAACQkWg2AAAAbElEQVQoke3PsQ3AMAhEUVOyAxNQ2RPiDaFiAnagdLrIRSxbkdKlpHjoPohIa42ZiQgRMzMi3F1VzczdIyIzEZGImBlKKfdRa91iEJHHTysMY4ztjBnD9w29d1V92WBmW7xsWOGjhhn/DScNFxklgAgd8bB0AAAAAElFTkSuQmCC" y="0"/>
+  </g>
+  <clipPath id="cp00795434">
+   <polygon points="0,434 795,434 795,0 0,0"/>
+  </clipPath>
+  <g clip-path="url(#cp00795434)">
+   <g font-family="FreeSans" font-size="8" font-style="normal" font-weight="bold" transform="translate(188.675,231.342) rotate(-0,20.5,0)" xml:space="preserve">
+    <text fill="rgb(0,0,0)" x="0 3 " y="-4">(f</text>
+    <text fill="rgb(0,0,0)" font-size="5.6" x="6 " y="-2">x</text>
+    <text fill="rgb(0,0,0)" x="9 11 " y="-4">,f</text>
+    <text fill="rgb(0,0,0)" font-size="5.6" x="14 " y="-2">y</text>
+    <text fill="rgb(0,0,0)" x="17 20 25 28 32 34 38 " y="-4">)=(4,1)</text>
+   </g>
+   <image height="16" image-rendering="optimizeSpeed" transform="matrix(3.01131,0,0,-3.01131,185.084,289.523)" width="16" x="0" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAIAAACQkWg2AAAAiElEQVQokZXSsQ3FMAhF0a/XsQMTUMEkXtWb2BUTMIPd/iJSisS2SHfK+wS/MUatlYhKKRkjIkSEmd09Y7g7M4tIRGSM1hoRmdmc821VfRi99zmnqhLR22b2MJLpt5FMv41l+mEGlumHGchf4DLyF7iMXfpuBnbpuxn49EgRgU+P5O44pC9n/AEtSYATs0J50wAAAABJRU5ErkJggg==" y="0"/>
+  </g>
+  <clipPath id="cp00795434">
+   <polygon points="0,434 795,434 795,0 0,0"/>
+  </clipPath>
+  <g clip-path="url(#cp00795434)">
+   <g font-family="FreeSans" font-size="8" font-style="normal" font-weight="bold" transform="translate(269.773,231.342) rotate(-0,20.5,0)" xml:space="preserve">
+    <text fill="rgb(0,0,0)" x="0 3 " y="-4">(f</text>
+    <text fill="rgb(0,0,0)" font-size="5.6" x="6 " y="-2">x</text>
+    <text fill="rgb(0,0,0)" x="9 11 " y="-4">,f</text>
+    <text fill="rgb(0,0,0)" font-size="5.6" x="14 " y="-2">y</text>
+    <text fill="rgb(0,0,0)" x="17 20 25 28 32 34 38 " y="-4">)=(3,3)</text>
+   </g>
+   <image height="16" image-rendering="optimizeSpeed" transform="matrix(3.01131,0,0,-3.01131,266.182,289.523)" width="16" x="0" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAIAAACQkWg2AAAArUlEQVQokZXSvRGFIBAE4HWMaILseqAFSK4kLAkjaqAECSniCDEweG/8QSzgm53bPYQQWmshBCJSSnnvRSTnzMwAmDnnLCLee6UUEYGIPpm51ppS0lozs9Y6pRRjBOCcM8aUUtZ1LaUYY5xzALAsy5E1mAMR+WRwuHHzyxo087Ztx03W2mmaYoz9DnC66TUH1x76BrfddQye+n4y6Gx0a9Df9Wrw+gsng5H/+Tc7KDV6EPA54VQAAAAASUVORK5CYII=" y="0"/>
+  </g>
+  <clipPath id="cp00795434">
+   <polygon points="0,434 795,434 795,0 0,0"/>
+  </clipPath>
+  <g clip-path="url(#cp00795434)">
+   <g font-family="FreeSans" font-size="8" font-style="normal" font-weight="bold" transform="translate(350.871,231.342) rotate(-0,20.5,0)" xml:space="preserve">
+    <text fill="rgb(0,0,0)" x="0 3 " y="-4">(f</text>
+    <text fill="rgb(0,0,0)" font-size="5.6" x="6 " y="-2">x</text>
+    <text fill="rgb(0,0,0)" x="9 11 " y="-4">,f</text>
+    <text fill="rgb(0,0,0)" font-size="5.6" x="14 " y="-2">y</text>
+    <text fill="rgb(0,0,0)" x="17 20 25 28 32 34 38 " y="-4">)=(2,4)</text>
+   </g>
+   <image height="16" image-rendering="optimizeSpeed" transform="matrix(3.01131,0,0,-3.01131,347.28,289.523)" width="16" x="0" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAIAAACQkWg2AAAAV0lEQVQokbXPwQ2AMAxDUS/jOZ05vUw4wKGIhgakXn/kqg+SbGembUkkAZCsOt7Pk955dezof+bs2G+IiD+G/uxm6MwmhsWsOld9YXj2lmHsHwxX3244AG3zfmAWAeCtAAAAAElFTkSuQmCC" y="0"/>
+  </g>
+  <clipPath id="cp00795434">
+   <polygon points="0,434 795,434 795,0 0,0"/>
+  </clipPath>
+  <g clip-path="url(#cp00795434)">
+   <g font-family="FreeSans" font-size="8" font-style="normal" font-weight="bold" transform="translate(431.969,231.342) rotate(-0,20.5,0)" xml:space="preserve">
+    <text fill="rgb(0,0,0)" x="0 3 " y="-4">(f</text>
+    <text fill="rgb(0,0,0)" font-size="5.6" x="6 " y="-2">x</text>
+    <text fill="rgb(0,0,0)" x="9 11 " y="-4">,f</text>
+    <text fill="rgb(0,0,0)" font-size="5.6" x="14 " y="-2">y</text>
+    <text fill="rgb(0,0,0)" x="17 20 25 28 32 34 38 " y="-4">)=(4,2)</text>
+   </g>
+   <image height="16" image-rendering="optimizeSpeed" transform="matrix(3.01131,0,0,-3.01131,428.378,289.523)" width="16" x="0" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAIAAACQkWg2AAAAcklEQVQoka2RsQ3AIAwEjdiAHX4aSvZgGAahY5nfAc+QAilKkYAjubvq76ULJEUk5ywiY4wjx5RSKUVVe++L55wbFgAkSQKwcFTVX5IAwPh+cay13gMWidjfL46ttefwURIcOuwlTh02Er8OXxLXDq+SC5dhT/DDZFs/AAAAAElFTkSuQmCC" y="0"/>
+  </g>
+  <clipPath id="cp00795434">
+   <polygon points="0,434 795,434 795,0 0,0"/>
+  </clipPath>
+  <g clip-path="url(#cp00795434)">
+   <g font-family="FreeSans" font-size="8" font-style="normal" font-weight="bold" transform="translate(513.067,231.342) rotate(-0,20.5,0)" xml:space="preserve">
+    <text fill="rgb(0,0,0)" x="0 3 " y="-4">(f</text>
+    <text fill="rgb(0,0,0)" font-size="5.6" x="6 " y="-2">x</text>
+    <text fill="rgb(0,0,0)" x="9 11 " y="-4">,f</text>
+    <text fill="rgb(0,0,0)" font-size="5.6" x="14 " y="-2">y</text>
+    <text fill="rgb(0,0,0)" x="17 20 25 28 32 34 38 " y="-4">)=(0,5)</text>
+   </g>
+   <image height="16" image-rendering="optimizeSpeed" transform="matrix(3.01131,0,0,-3.01131,509.476,289.523)" width="16" x="0" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAIAAACQkWg2AAAAVElEQVQokZXSOw1AQQhE0UdCgxAazKwcNOBm1WyBEFqehjv9yYSPnHM+EnF3BmYGAa0q1mBmDHQ3AvreQwBH7r0M0BnwljQzWQO9NP4ljQjWsLsI/HhhGAqbuF8bAAAAAElFTkSuQmCC" y="0"/>
+  </g>
+  <clipPath id="cp00795434">
+   <polygon points="0,434 795,434 795,0 0,0"/>
+  </clipPath>
+  <g clip-path="url(#cp00795434)">
+   <g font-family="FreeSans" font-size="8" font-style="normal" font-weight="bold" transform="translate(594.165,231.342) rotate(-0,20.5,0)" xml:space="preserve">
+    <text fill="rgb(0,0,0)" x="0 3 " y="-4">(f</text>
+    <text fill="rgb(0,0,0)" font-size="5.6" x="6 " y="-2">x</text>
+    <text fill="rgb(0,0,0)" x="9 11 " y="-4">,f</text>
+    <text fill="rgb(0,0,0)" font-size="5.6" x="14 " y="-2">y</text>
+    <text fill="rgb(0,0,0)" x="17 20 25 28 32 34 38 " y="-4">)=(3,4)</text>
+   </g>
+   <image height="16" image-rendering="optimizeSpeed" transform="matrix(3.01131,0,0,-3.01131,590.574,289.523)" width="16" x="0" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAIAAACQkWg2AAAAV0lEQVQokc2PsQ3AQAgD3TII83gkGIl5GISWtKSIRPPK96ezD2ZWVZlJEgDJzKwqMxMRVY2I7o4IVRURbKCXdAUNKTbQlOJ8g7vf3LC691/D1/IlDVP6AKDMfnXCkOPMAAAAAElFTkSuQmCC" y="0"/>
+  </g>
+  <clipPath id="cp00795434">
+   <polygon points="0,434 795,434 795,0 0,0"/>
+  </clipPath>
+  <g clip-path="url(#cp00795434)">
+   <g font-family="FreeSans" font-size="8" font-style="normal" font-weight="bold" transform="translate(675.263,231.342) rotate(-0,20.5,0)" xml:space="preserve">
+    <text fill="rgb(0,0,0)" x="0 3 " y="-4">(f</text>
+    <text fill="rgb(0,0,0)" font-size="5.6" x="6 " y="-2">x</text>
+    <text fill="rgb(0,0,0)" x="9 11 " y="-4">,f</text>
+    <text fill="rgb(0,0,0)" font-size="5.6" x="14 " y="-2">y</text>
+    <text fill="rgb(0,0,0)" x="17 20 25 28 32 34 38 " y="-4">)=(4,3)</text>
+   </g>
+   <image height="16" image-rendering="optimizeSpeed" transform="matrix(3.01131,0,0,-3.01131,671.672,289.523)" width="16" x="0" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAIAAACQkWg2AAAAjklEQVQokZXRrRUGIQxE0dkDJoWkmhVpgyJohAqwMRRDCokBsQL5/Sy4J+eegaq6u4gQ0U6Dmc3MzJh5p0FEIuLuqrrTIedcSokxppTGGK+NI4CqXmYG4L5vAK2118YRgIhC732Nm3PuYHAEcHfsP7AaRwARCZ+A/xgcAUTkYubNB1bjCODuodb6C/AV8wBUPGc9iPoYygAAAABJRU5ErkJggg==" y="0"/>
+  </g>
+  <clipPath id="cp00795434">
+   <polygon points="0,434 795,434 795,0 0,0"/>
+  </clipPath>
+  <g clip-path="url(#cp00795434)">
+   <g font-family="FreeSans" font-size="8" font-style="normal" font-weight="bold" transform="translate(107.577,328.231) rotate(-0,20.5,0)" xml:space="preserve">
+    <text fill="rgb(0,0,0)" x="0 3 " y="-4">(f</text>
+    <text fill="rgb(0,0,0)" font-size="5.6" x="6 " y="-2">x</text>
+    <text fill="rgb(0,0,0)" x="9 11 " y="-4">,f</text>
+    <text fill="rgb(0,0,0)" font-size="5.6" x="14 " y="-2">y</text>
+    <text fill="rgb(0,0,0)" x="17 20 25 28 32 34 38 " y="-4">)=(5,0)</text>
+   </g>
+   <image height="16" image-rendering="optimizeSpeed" transform="matrix(3.01131,0,0,-3.01131,103.986,386.412)" width="16" x="0" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAIAAACQkWg2AAAAP0lEQVQoke3LMQ3AQAwDwKibgRiPIX0gGU+AeE0xdKz0t1/triSSSbobwMzYrirbMwPgnJOEpKSnPrrhhv+EF0X1GAfHVgegAAAAAElFTkSuQmCC" y="0"/>
+  </g>
+  <clipPath id="cp00795434">
+   <polygon points="0,434 795,434 795,0 0,0"/>
+  </clipPath>
+  <g clip-path="url(#cp00795434)">
+   <g font-family="FreeSans" font-size="8" font-style="normal" font-weight="bold" transform="translate(188.675,328.231) rotate(-0,20.5,0)" xml:space="preserve">
+    <text fill="rgb(0,0,0)" x="0 3 " y="-4">(f</text>
+    <text fill="rgb(0,0,0)" font-size="5.6" x="6 " y="-2">x</text>
+    <text fill="rgb(0,0,0)" x="9 11 " y="-4">,f</text>
+    <text fill="rgb(0,0,0)" font-size="5.6" x="14 " y="-2">y</text>
+    <text fill="rgb(0,0,0)" x="17 20 25 28 32 34 38 " y="-4">)=(1,5)</text>
+   </g>
+   <image height="16" image-rendering="optimizeSpeed" transform="matrix(3.01131,0,0,-3.01131,185.084,386.412)" width="16" x="0" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAIAAACQkWg2AAAAoklEQVQokY3OoQ3EMAyF4T7oHUxDjNJJMlI7UjaJkUGwZ4hhC46celLP0JL/pw+ttVrrvu8iwsxEFBHubmZjDFU1M3ePCCJiZpRSvm8Ree+x1nrZ++1xHEfeIyL4PCU9ZoY5Z94TEei95z21Vmzblve4O3rvqjrGyHjcHXPOx957j7+eR4/zPPMeM8NaK+8REZRS8h4iQmst71FVXNeV9zDzDcpIgAgsATeTAAAAAElFTkSuQmCC" y="0"/>
+  </g>
+  <clipPath id="cp00795434">
+   <polygon points="0,434 795,434 795,0 0,0"/>
+  </clipPath>
+  <g clip-path="url(#cp00795434)">
+   <g font-family="FreeSans" font-size="8" font-style="normal" font-weight="bold" transform="translate(269.773,328.231) rotate(-0,20.5,0)" xml:space="preserve">
+    <text fill="rgb(0,0,0)" x="0 3 " y="-4">(f</text>
+    <text fill="rgb(0,0,0)" font-size="5.6" x="6 " y="-2">x</text>
+    <text fill="rgb(0,0,0)" x="9 11 " y="-4">,f</text>
+    <text fill="rgb(0,0,0)" font-size="5.6" x="14 " y="-2">y</text>
+    <text fill="rgb(0,0,0)" x="17 20 25 28 32 34 38 " y="-4">)=(5,1)</text>
+   </g>
+   <image height="16" image-rendering="optimizeSpeed" transform="matrix(3.01131,0,0,-3.01131,266.182,386.412)" width="16" x="0" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAIAAACQkWg2AAAAqUlEQVQokZXSsQ3FIAwEUHSdd6CloYJJGCmMxCZJ5YLaM+Ayv0CiSBCf9E8n38mmtZZzJqJaaynFGFNKqbUS0XEcrTXnXErpvu+UknMOIhJCUFVm9t4T0Xme1lpr7XVdROS9Z2ZVDSGICDadiMQYVRWbbuTi4WKMUzdy8XB/+2DTjTuxv0+/E/v79Fy83bo33m7dB/v79Fx8+gsRwae/YGZM3aI3pm5x5w/jmYAWSdQYMgAAAABJRU5ErkJggg==" y="0"/>
+  </g>
+  <clipPath id="cp00795434">
+   <polygon points="0,434 795,434 795,0 0,0"/>
+  </clipPath>
+  <g clip-path="url(#cp00795434)">
+   <g font-family="FreeSans" font-size="8" font-style="normal" font-weight="bold" transform="translate(350.871,328.231) rotate(-0,20.5,0)" xml:space="preserve">
+    <text fill="rgb(0,0,0)" x="0 3 " y="-4">(f</text>
+    <text fill="rgb(0,0,0)" font-size="5.6" x="6 " y="-2">x</text>
+    <text fill="rgb(0,0,0)" x="9 11 " y="-4">,f</text>
+    <text fill="rgb(0,0,0)" font-size="5.6" x="14 " y="-2">y</text>
+    <text fill="rgb(0,0,0)" x="17 20 25 28 32 34 38 " y="-4">)=(2,5)</text>
+   </g>
+   <image height="16" image-rendering="optimizeSpeed" transform="matrix(3.01131,0,0,-3.01131,347.28,386.412)" width="16" x="0" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAIAAACQkWg2AAAAcElEQVQokZXQsQ0AMAgDQbcMwjweiYzkeRiENunoIkF7xUs2SEqqqqqSRNLMzOzncHcA7h4RmXnvzcyI+DmG4XYMw+0YhtsxDLdjdRFJrC5yd6wuqip04JwzWYLVRWaGX/jnWF0kaRpux+oiSRiG2x+hL351839BGgAAAABJRU5ErkJggg==" y="0"/>
+  </g>
+  <clipPath id="cp00795434">
+   <polygon points="0,434 795,434 795,0 0,0"/>
+  </clipPath>
+  <g clip-path="url(#cp00795434)">
+   <g font-family="FreeSans" font-size="8" font-style="normal" font-weight="bold" transform="translate(431.969,328.231) rotate(-0,20.5,0)" xml:space="preserve">
+    <text fill="rgb(0,0,0)" x="0 3 " y="-4">(f</text>
+    <text fill="rgb(0,0,0)" font-size="5.6" x="6 " y="-2">x</text>
+    <text fill="rgb(0,0,0)" x="9 11 " y="-4">,f</text>
+    <text fill="rgb(0,0,0)" font-size="5.6" x="14 " y="-2">y</text>
+    <text fill="rgb(0,0,0)" x="17 20 25 28 32 34 38 " y="-4">)=(5,2)</text>
+   </g>
+   <image height="16" image-rendering="optimizeSpeed" transform="matrix(3.01131,0,0,-3.01131,428.378,386.412)" width="16" x="0" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAIAAACQkWg2AAAAZElEQVQokd2RsQnAMAwEv9UgmkcjySP9PBpErVMoRcDGKF1IfXB/8IgIkgBIRoSIuHtmqqqZzTnNTFUz091FBGe86lB4jLHFqw79mFvXjykd+jGlw4sYgCSeuLOGf/5wXvvgDxeqU351YDPZlQAAAABJRU5ErkJggg==" y="0"/>
+  </g>
+  <clipPath id="cp00795434">
+   <polygon points="0,434 795,434 795,0 0,0"/>
+  </clipPath>
+  <g clip-path="url(#cp00795434)">
+   <g font-family="FreeSans" font-size="8" font-style="normal" font-weight="bold" transform="translate(513.067,328.231) rotate(-0,20.5,0)" xml:space="preserve">
+    <text fill="rgb(0,0,0)" x="0 3 " y="-4">(f</text>
+    <text fill="rgb(0,0,0)" font-size="5.6" x="6 " y="-2">x</text>
+    <text fill="rgb(0,0,0)" x="9 11 " y="-4">,f</text>
+    <text fill="rgb(0,0,0)" font-size="5.6" x="14 " y="-2">y</text>
+    <text fill="rgb(0,0,0)" x="17 20 25 28 32 34 38 " y="-4">)=(4,4)</text>
+   </g>
+   <image height="16" image-rendering="optimizeSpeed" transform="matrix(3.01131,0,0,-3.01131,509.476,386.412)" width="16" x="0" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAIAAACQkWg2AAAAaklEQVQokZWPsQ3AIBADbTG4YTL+JyMFElEieKDyVT5dkmRmANw9ZpJmltwdQM4ZQCklZpKQBEBSa+2EU/duvwdffHe+a8CYi4ZaK8nrhnPP23Do+TSceP4NW8/kO/bMGwLPsmHliRqmngdWFyW/srn9tgAAAABJRU5ErkJggg==" y="0"/>
+  </g>
+  <clipPath id="cp00795434">
+   <polygon points="0,434 795,434 795,0 0,0"/>
+  </clipPath>
+  <g clip-path="url(#cp00795434)">
+   <g font-family="FreeSans" font-size="8" font-style="normal" font-weight="bold" transform="translate(594.165,328.231) rotate(-0,20.5,0)" xml:space="preserve">
+    <text fill="rgb(0,0,0)" x="0 3 " y="-4">(f</text>
+    <text fill="rgb(0,0,0)" font-size="5.6" x="6 " y="-2">x</text>
+    <text fill="rgb(0,0,0)" x="9 11 " y="-4">,f</text>
+    <text fill="rgb(0,0,0)" font-size="5.6" x="14 " y="-2">y</text>
+    <text fill="rgb(0,0,0)" x="17 20 25 28 32 34 38 " y="-4">)=(3,5)</text>
+   </g>
+   <image height="16" image-rendering="optimizeSpeed" transform="matrix(3.01131,0,0,-3.01131,590.574,386.412)" width="16" x="0" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAIAAACQkWg2AAAAc0lEQVQokZXRoQ0AMQxDUdMM4nkyUjpS5skgoT2QAwdOlUs/eJJluHtVdXdEmBnJzNx7ZyZJM4uI7q4qdweA33pQoNujQLdHgW6PAt0eBbo9CnT7VXR7FExda4nrcfUaSej2KPitBwVXr5kZdHsUKPZXeQCZuH5vsdqY0wAAAABJRU5ErkJggg==" y="0"/>
+  </g>
+  <clipPath id="cp00795434">
+   <polygon points="0,434 795,434 795,0 0,0"/>
+  </clipPath>
+  <g clip-path="url(#cp00795434)">
+   <g font-family="FreeSans" font-size="8" font-style="normal" font-weight="bold" transform="translate(675.263,328.231) rotate(-0,20.5,0)" xml:space="preserve">
+    <text fill="rgb(0,0,0)" x="0 3 " y="-4">(f</text>
+    <text fill="rgb(0,0,0)" font-size="5.6" x="6 " y="-2">x</text>
+    <text fill="rgb(0,0,0)" x="9 11 " y="-4">,f</text>
+    <text fill="rgb(0,0,0)" font-size="5.6" x="14 " y="-2">y</text>
+    <text fill="rgb(0,0,0)" x="17 20 25 28 32 34 38 " y="-4">)=(5,3)</text>
+   </g>
+   <image height="16" image-rendering="optimizeSpeed" transform="matrix(3.01131,0,0,-3.01131,671.672,386.412)" width="16" x="0" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAIAAACQkWg2AAAAdUlEQVQokZXRsQ3AQAhDUbcMwjyM5BuJeTwI7aUgSpMo4loXT6CPzJRkZiSryt0jYu8dEe5eVSTNTFJmAsDn+qNgbreCtdbQbgVzuxXM7VYwt1vB3L6VZx1+j6NqmYm53QqOqpkZjqqRxHv9vxBH1SRhbrdyAaEIfm+VmVpsAAAAAElFTkSuQmCC" y="0"/>
+  </g>
+  <clipPath id="cp00795434">
+   <polygon points="0,434 795,434 795,0 0,0"/>
+  </clipPath>
+  <g clip-path="url(#cp00795434)">
+   <g font-family="FreeSans" font-size="11" font-style="normal" font-weight="bold" transform="translate(-2.84217e-14,21.7085) rotate(-0,150.5,-12)" xml:space="preserve">
+    <text fill="rgb(0,0,0)" x="0 7 14 21 25 28 34 38 41 48 54 58 62 68 72 79 85 88 91 99 103 107 113 120 126 132 138 141 144 152 158 165 168 172 176 182 188 191 194 202 209 215 219 225 231 237 240 243 247 255 261 267 273 276 283 287 290 297 " y="-3">Fourier patterns: Nfreq=32, Nshift=1, Npat=32  (N=16 grid)</text>
+   </g>
+  </g>
+ </g>
+</svg>

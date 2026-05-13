@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<svg height="237pt" viewBox="0 0 216 237" width="216pt" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+ <title>Figure 1</title>
+ <desc>
+Creator: GL2PS 1.4.2, (C) 1999-2020 C. Geuzaine
+For: Octave
+CreationDate: Wed May 13 13:31:44 2026
+</desc>
+ <defs/>
+ <polygon fill="#ffffff" points="0,0 216,0 216,237 0,237"/>
+ <g>
+  <polygon fill="#ffffff" points="0,237 216,237 216,0 0,0" shape-rendering="crispEdges"/>
+  <clipPath id="cp00216237">
+   <polygon points="0,237 216,237 216,0 0,0"/>
+  </clipPath>
+  <g clip-path="url(#cp00216237)">
+   <g font-family="FreeSans" font-size="12" font-style="normal" font-weight="bold" transform="translate(52,32.336) rotate(-0,56,0)" xml:space="preserve">
+    <text fill="rgb(0,0,0)" x="0 4 " y="-4">(f</text>
+    <text fill="rgb(0,0,0)" font-size="8.4" x="8 " y="-2">x</text>
+    <text fill="rgb(0,0,0)" x="13 16 19 " y="-4">, f</text>
+    <text fill="rgb(0,0,0)" font-size="8.4" x="23 " y="-2">y</text>
+    <text fill="rgb(0,0,0)" x="28 32 35 42 45 49 56 59 62 69 73 76 " y="-4">) = (0, 1), </text>
+    <text fill="rgb(0,0,0)" x="79 " y="-4">φ</text>
+    <text fill="rgb(0,0,0)" x="88 91 98 101 " y="-4"> = 0</text>
+    <text fill="rgb(0,0,0)" font-size="8.4" x="108 " y="-9">∘</text>
+   </g>
+   <image height="48" image-rendering="optimizeSpeed" transform="matrix(3.78,0,0,-3.78,17.28,223.776)" width="48" x="0" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAIAAADYYG7QAAAAsUlEQVRYhe3YIQ4EIRBE0WXThjtgx6Dg/ocAhUDPGbCM7jUj62/CP8FLJW06rLU+pL5qwG84kN33rTa4cAvhQDbGUBtcuIVwIGutqQ0u3EI4kPXe1QYXbiEcKFzXpTa4cAvhQCHGqDa4cAvhQKe/61zZWziQpZTUBhduIRzIcs5qgwu3EA5ktVa1wYVbCAeyUora4MIthAOFOafa4MIthAOF88l/CQcKe2+1wYVbCAd6AM7CGFim5a9FAAAAAElFTkSuQmCC" y="0"/>
+  </g>
+ </g>
+</svg>

@@ -1,0 +1,53 @@
+Building phantom (shared across all cases)...
+generating tetrahedral mesh from closed surfaces ...
+creating volumetric mesh from a surface mesh ...
+volume mesh generation is complete
+Surface Mesh Extraction Utility (Based on CGAL 5.6.1)
+(modified for iso2mesh by Qianqian Fang)
+http://iso2mesh.sf.net
+
+RNG seed 1648335518
+set initial mesh size to 50
+Final number of points: 289
+WARNING- Some triangles have been reversed to achieve orientation.
+Surface Mesh Extraction Utility (Based on CGAL 5.6.1)
+(modified for iso2mesh by Qianqian Fang)
+http://iso2mesh.sf.net
+
+RNG seed 1648335518
+set initial mesh size to 50
+Final number of points: 476
+generating tetrahedral mesh from closed surfaces ...
+creating volumetric mesh from a surface mesh ...
+volume mesh generation is complete
+generating tetrahedral mesh from closed surfaces ...
+creating volumetric mesh from a surface mesh ...
+volume mesh generation is complete
+
+[1/10] basis=hadamard params=(16)
+iter [   1]: residual=5.418888e-07, relres=1.000000e+00 lambda=1.000000e-04 (time=16.428518 s)
+iter [   2]: residual=5.021767e-08, relres=9.267154e-02 lambda=1.000000e-04 (time=12.944228 s)
+iter [   3]: residual=1.145559e-08, relres=2.114010e-02 lambda=1.000000e-04 (time=13.199300 s)
+iter [   4]: residual=8.183677e-09, relres=1.510213e-02 lambda=1.000000e-04 (time=15.633943 s)
+iter [   5]: residual=6.846968e-09, relres=1.263538e-02 lambda=1.000000e-04 (time=13.627225 s)
+iter [   6]: residual=6.147464e-09, relres=1.134451e-02 lambda=1.000000e-04 (time=12.968794 s)
+iter [   7]: residual=5.709008e-09, relres=1.053539e-02 lambda=1.000000e-04 (time=13.003931 s)
+iter [   8]: residual=5.374098e-09, relres=9.917344e-03 lambda=1.000000e-04 (time=13.012486 s)
+iter [   9]: residual=5.112915e-09, relres=9.435358e-03 lambda=1.000000e-04 (time=14.372478 s)
+iter [  10]: residual=4.885480e-09, relres=9.015650e-03 lambda=1.000000e-04 (time=17.080013 s)
+  Npat=16 Nmeas=256 t_recon=142s | peak1=0.0098 peak2=0.0115 CNR=10.96 loc1=0.82 loc2=0.75
+
+[2/10] basis=hadamard params=(64)
+iter [   1]: residual=8.938491e-07, relres=1.000000e+00 lambda=1.000000e-04 (time=86.123564 s)
+iter [   2]: residual=1.560039e-07, relres=1.745304e-01 lambda=1.000000e-04 (time=89.052416 s)
+iter [   3]: residual=5.972688e-08, relres=6.681987e-02 lambda=1.000000e-04 (time=90.863736 s)
+iter [   4]: residual=4.935291e-08, relres=5.521391e-02 lambda=1.000000e-04 (time=170.888565 s)
+iter [   5]: residual=4.476230e-08, relres=5.007814e-02 lambda=1.000000e-04 (time=91.418317 s)
+iter [   6]: residual=4.193889e-08, relres=4.691943e-02 lambda=1.000000e-04 (time=85.831262 s)
+iter [   7]: residual=3.994032e-08, relres=4.468351e-02 lambda=1.000000e-04 (time=125.839393 s)
+iter [   8]: residual=3.836819e-08, relres=4.292468e-02 lambda=1.000000e-04 (time=107.620329 s)
+iter [   9]: residual=3.704128e-08, relres=4.144019e-02 lambda=1.000000e-04 (time=91.783591 s)
+iter [  10]: residual=3.589372e-08, relres=4.015635e-02 lambda=1.000000e-04 (time=87.843516 s)
+  Npat=64 Nmeas=4096 t_recon=1027s | peak1=0.0108 peak2=0.0142 CNR=15.10 loc1=0.66 loc2=0.89
+
+[3/10] basis=hadamard params=(128)

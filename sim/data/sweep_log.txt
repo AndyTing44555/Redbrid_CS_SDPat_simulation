@@ -1,0 +1,43 @@
+Building phantom (shared across all cases)...
+generating tetrahedral mesh from closed surfaces ...
+creating volumetric mesh from a surface mesh ...
+volume mesh generation is complete
+Surface Mesh Extraction Utility (Based on CGAL 5.6.1)
+(modified for iso2mesh by Qianqian Fang)
+http://iso2mesh.sf.net
+
+RNG seed 1648335518
+set initial mesh size to 50
+Final number of points: 289
+WARNING- Some triangles have been reversed to achieve orientation.
+Surface Mesh Extraction Utility (Based on CGAL 5.6.1)
+(modified for iso2mesh by Qianqian Fang)
+http://iso2mesh.sf.net
+
+RNG seed 1648335518
+set initial mesh size to 50
+Final number of points: 476
+generating tetrahedral mesh from closed surfaces ...
+creating volumetric mesh from a surface mesh ...
+volume mesh generation is complete
+generating tetrahedral mesh from closed surfaces ...
+creating volumetric mesh from a surface mesh ...
+volume mesh generation is complete
+
+[1/12] basis=hadamard params=([2 8])
+iter [   1]: residual=2.057158e-07, relres=1.000000e+00 lambda=1.000000e-04 (time=13.014398 s)
+iter [   2]: residual=2.001162e-08, relres=9.727803e-02 lambda=1.000000e-04 (time=12.984667 s)
+iter [   3]: residual=5.258871e-09, relres=2.556377e-02 lambda=1.000000e-04 (time=12.805872 s)
+iter [   4]: residual=4.008545e-09, relres=1.948584e-02 lambda=1.000000e-04 (time=13.047205 s)
+iter [   5]: residual=3.521722e-09, relres=1.711936e-02 lambda=1.000000e-04 (time=12.879085 s)
+  Npat=16 Nmeas=256 t_recon=65s | peak1=0.0090 peak2=0.0101 CNR=9.39 loc1=0.32 loc2=1.38
+
+[2/12] basis=hadamard params=([4 8])
+iter [   1]: residual=2.738113e-07, relres=1.000000e+00 lambda=1.000000e-04 (time=26.350950 s)
+iter [   2]: residual=3.876418e-08, relres=1.415726e-01 lambda=1.000000e-04 (time=25.883722 s)
+iter [   3]: residual=1.421654e-08, relres=5.192095e-02 lambda=1.000000e-04 (time=24.553157 s)
+iter [   4]: residual=1.152316e-08, relres=4.208432e-02 lambda=1.000000e-04 (time=24.547763 s)
+iter [   5]: residual=1.030677e-08, relres=3.764185e-02 lambda=1.000000e-04 (time=24.390236 s)
+  Npat=32 Nmeas=1024 t_recon=126s | peak1=0.0094 peak2=0.0111 CNR=12.84 loc1=0.52 loc2=1.43
+
+[3/12] basis=hadamard params=([3 16])

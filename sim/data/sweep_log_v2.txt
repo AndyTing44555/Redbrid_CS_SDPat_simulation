@@ -1,0 +1,99 @@
+Building phantom (shared across all cases)...
+generating tetrahedral mesh from closed surfaces ...
+creating volumetric mesh from a surface mesh ...
+volume mesh generation is complete
+Surface Mesh Extraction Utility (Based on CGAL 5.6.1)
+(modified for iso2mesh by Qianqian Fang)
+http://iso2mesh.sf.net
+
+RNG seed 1648335518
+set initial mesh size to 50
+Final number of points: 289
+Surface Mesh Extraction Utility (Based on CGAL 5.6.1)
+(modified for iso2mesh by Qianqian Fang)
+http://iso2mesh.sf.net
+
+RNG seed 1648335518
+set initial mesh size to 50
+Final number of points: 476
+generating tetrahedral mesh from closed surfaces ...
+creating volumetric mesh from a surface mesh ...
+volume mesh generation is complete
+generating tetrahedral mesh from closed surfaces ...
+creating volumetric mesh from a surface mesh ...
+volume mesh generation is complete
+
+[1/9] basis=hadamard params=(16)
+iter [   1]: residual=5.418478e-07, relres=1.000000e+00 lambda=1.000000e-04 (time=12.504243 s)
+iter [   2]: residual=5.020135e-08, relres=9.264843e-02 lambda=1.000000e-04 (time=12.716969 s)
+iter [   3]: residual=1.145351e-08, relres=2.113788e-02 lambda=1.000000e-04 (time=12.514252 s)
+iter [   4]: residual=8.182808e-09, relres=1.510167e-02 lambda=1.000000e-04 (time=12.606336 s)
+iter [   5]: residual=6.846552e-09, relres=1.263556e-02 lambda=1.000000e-04 (time=12.601712 s)
+  Npat=16 Nmeas=256 t_recon=63s | peak1=0.0097 peak2=0.0112 CNR=10.50 loc1=0.70 loc2=0.81
+
+[2/9] basis=hadamard params=(64)
+iter [   1]: residual=8.938080e-07, relres=1.000000e+00 lambda=1.000000e-04 (time=78.547345 s)
+iter [   2]: residual=1.559761e-07, relres=1.745073e-01 lambda=1.000000e-04 (time=78.926848 s)
+iter [   3]: residual=5.971689e-08, relres=6.681177e-02 lambda=1.000000e-04 (time=79.061477 s)
+iter [   4]: residual=4.934648e-08, relres=5.520926e-02 lambda=1.000000e-04 (time=77.379948 s)
+iter [   5]: residual=4.475715e-08, relres=5.007468e-02 lambda=1.000000e-04 (time=77.357475 s)
+  Npat=64 Nmeas=4096 t_recon=391s | peak1=0.0104 peak2=0.0134 CNR=14.22 loc1=0.52 loc2=1.52
+
+[3/9] basis=fourier params=(16 1)
+iter [   1]: residual=2.768593e-05, relres=1.000000e+00 lambda=1.000000e-04 (time=13.232912 s)
+iter [   2]: residual=2.906124e-06, relres=1.049676e-01 lambda=1.000000e-04 (time=13.314245 s)
+iter [   3]: residual=1.015034e-07, relres=3.666244e-03 lambda=1.000000e-04 (time=13.161139 s)
+iter [   4]: residual=8.109761e-08, relres=2.929200e-03 lambda=1.000000e-04 (time=13.118775 s)
+iter [   5]: residual=7.680786e-08, relres=2.774256e-03 lambda=1.000000e-04 (time=12.938541 s)
+  Npat=16 Nmeas=256 t_recon=66s | peak1=0.0103 peak2=0.0111 CNR=9.64 loc1=1.10 loc2=0.62
+
+[4/9] basis=fourier params=(16 3)
+iter [   1]: residual=2.520527e-04, relres=1.000000e+00 lambda=1.000000e-04 (time=42.028683 s)
+iter [   2]: residual=2.921102e-05, relres=1.158925e-01 lambda=1.000000e-04 (time=41.924137 s)
+iter [   3]: residual=1.182636e-06, relres=4.692017e-03 lambda=1.000000e-04 (time=42.149000 s)
+iter [   4]: residual=5.720747e-07, relres=2.269663e-03 lambda=1.000000e-04 (time=41.342269 s)
+iter [   5]: residual=5.497451e-07, relres=2.181072e-03 lambda=1.000000e-04 (time=42.366126 s)
+  Npat=48 Nmeas=2304 t_recon=210s | peak1=0.0095 peak2=0.0117 CNR=12.52 loc1=0.29 loc2=0.91
+
+[5/9] basis=fourier params=(32 1)
+iter [   1]: residual=1.115637e-04, relres=1.000000e+00 lambda=1.000000e-04 (time=23.044875 s)
+iter [   2]: residual=1.131462e-05, relres=1.014185e-01 lambda=1.000000e-04 (time=23.249694 s)
+iter [   3]: residual=2.867842e-07, relres=2.570586e-03 lambda=1.000000e-04 (time=23.144535 s)
+iter [   4]: residual=1.809159e-07, relres=1.621637e-03 lambda=1.000000e-04 (time=23.335440 s)
+iter [   5]: residual=1.612391e-07, relres=1.445264e-03 lambda=1.000000e-04 (time=23.315410 s)
+  Npat=32 Nmeas=1024 t_recon=116s | peak1=0.0100 peak2=0.0107 CNR=9.91 loc1=1.05 loc2=1.06
+
+[6/9] basis=fourier params=(32 3)
+iter [   1]: residual=1.008215e-03, relres=1.000000e+00 lambda=1.000000e-04 (time=284.351635 s)
+iter [   2]: residual=1.125017e-04, relres=1.115850e-01 lambda=1.000000e-04 (time=283.852614 s)
+iter [   3]: residual=4.353337e-06, relres=4.317867e-03 lambda=1.000000e-04 (time=508.593397 s)
+iter [   4]: residual=1.598251e-06, relres=1.585229e-03 lambda=1.000000e-04 (time=413.115045 s)
+iter [   5]: residual=1.261134e-06, relres=1.250858e-03 lambda=1.000000e-04 (time=377.577296 s)
+  Npat=96 Nmeas=9216 t_recon=1868s | peak1=0.0093 peak2=0.0115 CNR=12.99 loc1=0.65 loc2=1.02
+
+[7/9] basis=bar params=(4)
+iter [   1]: residual=4.791336e-06, relres=1.000000e+00 lambda=1.000000e-04 (time=10.803972 s)
+iter [   2]: residual=6.197757e-07, relres=1.293534e-01 lambda=1.000000e-04 (time=10.852318 s)
+iter [   3]: residual=5.035220e-08, relres=1.050901e-02 lambda=1.000000e-04 (time=9.915754 s)
+iter [   4]: residual=2.987858e-08, relres=6.235961e-03 lambda=1.000000e-04 (time=9.850144 s)
+iter [   5]: residual=2.249725e-08, relres=4.695401e-03 lambda=1.000000e-04 (time=10.675681 s)
+  Npat=8 Nmeas=64 t_recon=52s | peak1=0.0100 peak2=0.0122 CNR=9.55 loc1=3.41 loc2=1.97
+
+[8/9] basis=bar params=(8)
+iter [   1]: residual=2.695028e-05, relres=1.000000e+00 lambda=1.000000e-04 (time=13.941942 s)
+iter [   2]: residual=4.066754e-06, relres=1.508984e-01 lambda=1.000000e-04 (time=12.975128 s)
+iter [   3]: residual=4.085907e-07, relres=1.516091e-02 lambda=1.000000e-04 (time=13.674067 s)
+iter [   4]: residual=2.307196e-07, relres=8.560936e-03 lambda=1.000000e-04 (time=13.215466 s)
+iter [   5]: residual=1.802503e-07, relres=6.688252e-03 lambda=1.000000e-04 (time=13.712531 s)
+  Npat=16 Nmeas=256 t_recon=68s | peak1=0.0113 peak2=0.0148 CNR=13.45 loc1=0.81 loc2=1.25
+
+[9/9] basis=bar params=(16)
+iter [   1]: residual=1.120148e-04, relres=1.000000e+00 lambda=1.000000e-04 (time=30.876854 s)
+iter [   2]: residual=1.692123e-05, relres=1.510625e-01 lambda=1.000000e-04 (time=25.196292 s)
+iter [   3]: residual=1.866371e-06, relres=1.666182e-02 lambda=1.000000e-04 (time=25.194425 s)
+iter [   4]: residual=9.928639e-07, relres=8.863684e-03 lambda=1.000000e-04 (time=27.205453 s)
+iter [   5]: residual=7.560764e-07, relres=6.749789e-03 lambda=1.000000e-04 (time=25.035565 s)
+  Npat=32 Nmeas=1024 t_recon=134s | peak1=0.0115 peak2=0.0153 CNR=14.10 loc1=0.74 loc2=1.03
+
+All cases complete. Saved to sweep_results.mat
+
